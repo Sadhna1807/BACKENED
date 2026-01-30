@@ -1,0 +1,11 @@
+so we have to start oue survay from computer or mobile
+computer ------->  server {through(get)}
+                -----> listen
+                -------> /:home route
+                ---------> /login : login setup
+
+
+
+and
+from Server --------> computer {through (express)}
+   
